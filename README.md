@@ -12,6 +12,7 @@ codex plugin marketplace add kjanat/agent-plugins
 | [rust-analyzer](plugins/rust-analyzer/) | yes         | no    | Rust LSP with platform-specific memory protection |
 | [typescript](plugins/typescript/)       | yes         | no    | TypeScript 7 native language server (`tsc --lsp`) |
 | [blender-mcp](plugins/blender-mcp/)     | yes         | yes   | Blender Lab's official Blender MCP server         |
+| [typesafe](plugins/typesafe/)           | no          | yes   | TypeSafe System One API integration guidance      |
 
 ## Layout
 

@@ -1,0 +1,21 @@
+{
+	"name": "typesafe",
+	"version": "0.6.2",
+	"description": "Agent skills for building with the TypeSafe System One API.",
+	"author": {
+		"name": "TypeSafe AI",
+		"url": "https://typesafe.ai"
+	},
+	"homepage": "https://typesafe.ai",
+	"repository": "https://github.com/kjanat/agent-plugins",
+	"license": "MIT",
+	"skills": "./skills/",
+	"interface": {
+		"displayName": "TypeSafe",
+		"shortDescription": "Build integrations with the TypeSafe System One API.",
+		"longDescription": "Use typed questions and calibrated probabilities from TypeSafe models such as Jev. Get guidance on designing state and questions, interpreting answers, and testing integrations.",
+		"developerName": "TypeSafe AI",
+		"category": "Developer Tools",
+		"websiteURL": "https://typesafe.ai"
+	}
+}
