@@ -25,4 +25,9 @@ plugins/<name>/.codex-plugin/plugin.json  Codex manifest
 plugins/<name>/                           shared skills/, .mcp.json, assets/
 ```
 
+Claude Code installs `typesafe` and `vmactions-ci-workflow-skill` from their upstream
+repositories. Their `.claude-plugin/marketplace.json` entries pin each repository to a commit.
+Codex installs the copy of the upstream skill under `plugins/<name>/skills/`. Refresh the
+vmactions copy at the pinned commit with `mise run bootstrap.vmactions-skill`.
+
 <!-- markdownlint-disable-file -->
