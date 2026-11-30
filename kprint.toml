@@ -2,12 +2,13 @@ extends  = "https://raw.githubusercontent.com/kjanat/kjanat/master/configs/dprin
 excludes = ["plugins/vmactions-ci-workflow-skill/skills/**"]
 
 [exec]
-cwd         = "${configDir}"
-lineWidth   = 120
-indentWidth = 2
-useTabs     = false
-cacheKey    = "1"
-timeout     = 30
+cwd          = "${configDir}"
+lineWidth    = 120
+indentWidth  = 2
+useTabs      = false
+cacheKey     = "1"
+timeout      = 30
+playWithFire = true
 
 [[exec.commands]]
 command = "rustfmt --edition 2024"
