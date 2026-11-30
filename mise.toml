@@ -1,0 +1,28 @@
+[tasks."bootstrap.vmactions-skill"]
+description = "Copy SKILL.md and LICENSE from vmactions/vmactions-skill at the commit pinned in .claude-plugin/marketplace.json into the Codex plugin"
+shell       = "bash -c"
+run         = '''
+set -euo pipefail
+repository=vmactions/vmactions-skill
+vendored_directory=plugins/vmactions-ci-workflow-skill/skills/vmactions-ci
+sha=$(jq --raw-output --arg repository "$repository" \
+  '[.plugins[] | select(.source.source? == "github" and .source.repo == $repository) | .source.sha] | if length == 1 then .[0] else error("expected one pinned entry for \($repository)") end' \
+  .claude-plugin/marketplace.json)
+if [[ ! $sha =~ ^[0-9a-f]{40}$ ]]; then
+  echo ".claude-plugin/marketplace.json pins $repository to an invalid sha: $sha" >&2
+  exit 1
+fi
+for file in SKILL.md LICENSE; do
+  curl --fail --silent --show-error --location \
+    --output "$vendored_directory/$file" \
+    "https://raw.githubusercontent.com/$repository/$sha/$file"
+  echo "$vendored_directory/$file <- $repository@$sha"
+done
+'''
+
+[tools]
+kprint = { version = "latest", auto_update = true }
+tombi  = "latest"
+
+[tool_alias]
+kprint = "github:kjanat/kprint"

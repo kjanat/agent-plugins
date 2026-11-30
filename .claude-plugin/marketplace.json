@@ -28,6 +28,28 @@
 			"version": "1.0.0",
 			"source": "./plugins/blender-mcp",
 			"category": "creativity"
+		},
+		{
+			"name": "typesafe",
+			"description": "Agent skills for building with the TypeSafe System One API.",
+			"source": {
+				"source": "github",
+				"repo": "typesafe-ai/skills",
+				"ref": "main",
+				"sha": "302eea662c54bca6730873fe245bec1d69ebc23d"
+			},
+			"category": "development"
+		},
+		{
+			"name": "vmactions-ci-workflow-skill",
+			"description": "Write GitHub Actions CI that runs in BSD, illumos, Haiku, Hurd and other VMs with vmactions.",
+			"source": {
+				"source": "github",
+				"repo": "vmactions/vmactions-skill",
+				"ref": "main",
+				"sha": "5bd1d9edc98b5c86c90c1106f8d01912afd6bf08"
+			},
+			"category": "development"
 		}
 	]
 }

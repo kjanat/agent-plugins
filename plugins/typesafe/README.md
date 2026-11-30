@@ -24,6 +24,20 @@ codex plugin add typesafe@kjanat
 
 Start a new Codex session and ask it to use the TypeSafe skill for your integration.
 
+## Install in Claude Code
+
+Add the `kjanat` marketplace and install TypeSafe. Claude Code fetches the plugin directly from
+the upstream repository at the commit pinned in the marketplace. Renovate can update that pin
+on Mondays and automerges its update PRs.
+
+```sh
+claude plugin marketplace add kjanat/agent-plugins
+claude plugin install typesafe@kjanat
+```
+
+If you already configured the marketplace, run `claude plugin marketplace update kjanat` to
+refresh its catalog before installing.
+
 ## Upstream
 
-The bundled skill and its MIT license come from [TypeSafe AI's upstream plugin at version 0.6.2](https://github.com/typesafe-ai/skills/tree/302eea662c54bca6730873fe245bec1d69ebc23d).
+The skill bundled for Codex and its MIT license come from [TypeSafe AI's upstream plugin at version 0.6.2](https://github.com/typesafe-ai/skills/tree/302eea662c54bca6730873fe245bec1d69ebc23d).

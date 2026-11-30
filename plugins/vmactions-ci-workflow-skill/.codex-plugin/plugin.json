@@ -1,0 +1,21 @@
+{
+	"name": "vmactions-ci-workflow-skill",
+	"version": "0.1.0",
+	"description": "Write GitHub Actions CI that runs in BSD, illumos, Haiku, Hurd and other VMs with vmactions.",
+	"author": {
+		"name": "vmactions",
+		"url": "https://vmactions.org"
+	},
+	"homepage": "https://vmactions.org",
+	"repository": "https://github.com/kjanat/agent-plugins",
+	"license": "MIT",
+	"skills": "./skills/",
+	"interface": {
+		"displayName": "vmactions CI workflows",
+		"shortDescription": "Write GitHub Actions CI for platforms the hosted runners lack.",
+		"longDescription": "Write GitHub Actions workflows that boot FreeBSD, OpenBSD, NetBSD, DragonFlyBSD, Solaris, OmniOS, Haiku, GNU Hurd, openEuler or BlissOS VMs, or non-x86_64 guests, with the vmactions *-vm actions.",
+		"developerName": "vmactions",
+		"category": "Developer Tools",
+		"websiteURL": "https://vmactions.org"
+	}
+}

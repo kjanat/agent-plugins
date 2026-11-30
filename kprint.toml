@@ -1,0 +1,14 @@
+extends  = "https://raw.githubusercontent.com/kjanat/kjanat/master/configs/dprint.remote.json"
+excludes = ["plugins/vmactions-ci-workflow-skill/skills/**"]
+
+[exec]
+cwd         = "${configDir}"
+lineWidth   = 120
+indentWidth = 2
+useTabs     = false
+cacheKey    = "1"
+timeout     = 30
+
+[[exec.commands]]
+command = "rustfmt --edition 2024"
+exts    = ["rs"]
